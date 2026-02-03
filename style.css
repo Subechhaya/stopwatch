@@ -1,0 +1,40 @@
+.stopwatch-container {
+    font-size: 70px;         
+    font-weight: 700;
+    color: darkgreen;
+    margin: 30px;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+.main-container {
+    text-align: center;
+    font-size: 40px;          
+    padding: 10px;   
+    margin: 20px;   
+    font-family: 'Poppins', sans-serif;
+}
+
+button {
+    font-size: 14px;          
+    padding: 10px 20px;       
+    border-radius: 8px;
+    border: 1px solid black;
+    cursor: pointer;
+    font-family: 'Poppins';
+}
+
+.controls {
+     background-color: maroon; 
+     color: maroon;
+     padding: 20px;
+}
+
+.lap-item {
+    font-size: 24px;       
+    color: black;
+    padding: 8px;
+    border-bottom: 1px solid #eeeeee;
+    margin-top: 10px;
+    cursor: pointer;
+}
